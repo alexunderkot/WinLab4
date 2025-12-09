@@ -1,0 +1,14 @@
+﻿<Window x:Class="WinLab4.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:local="clr-namespace:WinLab4"
+        Title="Function 3D Viewer" Height="600" Width="800">
+    <DockPanel>
+        <ComboBox x:Name="GradientSelector" DockPanel.Dock="Top" Margin="5" SelectionChanged="GradientSelector_SelectionChanged">
+            <ComboBoxItem Content="Статический градиент" IsSelected="True" />
+            <ComboBoxItem Content="Переливающийся градиент" />
+            <ComboBoxItem Content="Музыкальный градиент" />
+        </ComboBox>
+        <TabControl x:Name="MainTabControl" DockPanel.Dock="Bottom" />
+    </DockPanel>
+</Window>
